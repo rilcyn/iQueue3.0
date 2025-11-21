@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iQueue | Real-time, AI-powered queue intelligence</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="app-shell">
+
+  <header class="top-nav">
+    <div class="brand">
+      <div class="logo-orbit">
+        <div class="logo-core"></div>
+        <div class="logo-ring"></div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">iQueue</span>
+        <span class="brand-tagline">Real-time, AI-powered queue intelligence</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link ">Home</a>
+      <a href="operations.html" class="nav-link ">Operations</a>
+      <a href="employee.html" class="nav-link ">Employee</a>
+      <a href="parking.html" class="nav-link nav-link-active">Parking</a>
+      <a href="sensor.html" class="nav-link ">Sensor</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="chip">
+        <span class="chip-icon">🌙</span>
+        <span class="chip-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+    <main class="main">
+      <header class="view-header">
+        <h2>Consumer Parking View</h2>
+        <p>Real-time parking availability and nearby occupancy.</p>
+      </header>
+      <div class="grid grid-parking">
+        <section class="card">
+          <div class="section-header">
+            <h3>Lot availability</h3>
+            <select id="lotFilter" class="select">
+              <option value="all">All lots</option>
+              <option value="A">Lot A</option>
+              <option value="B">Lot B</option>
+              <option value="C">Garage C</option>
+            </select>
+          </div>
+          <div class="parking-map">
+            <div class="parking-legend">
+              <span><span class="spot spot-free"></span> Free</span>
+              <span><span class="spot spot-busy"></span> Taken</span>
+            </div>
+            <div id="parkingGrid" class="parking-grid"></div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Nearest open spot</h3>
+          </div>
+          <p id="nearestSpot">Lot A · Spot A3 · 2 min walk to Terminal</p>
+          <p class="section-sub">Powered by live sensor counts and walking-time estimates.</p>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Nearby occupancy</h3>
+          </div>
+          <ul id="occupancyList" class="occupancy-list"></ul>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iQueue | Real-time, AI-powered queue intelligence</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+
+  <header class="top-nav">
+    <div class="brand">
+      <div class="logo-orbit">
+        <div class="logo-core"></div>
+        <div class="logo-ring"></div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">iQueue</span>
+        <span class="brand-tagline">Real-time, AI-powered queue intelligence</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link ">Home</a>
+      <a href="operations.html" class="nav-link nav-link-active">Operations</a>
+      <a href="employee.html" class="nav-link ">Employee</a>
+      <a href="parking.html" class="nav-link ">Parking</a>
+      <a href="sensor.html" class="nav-link ">Sensor</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="chip">
+        <span class="chip-icon">🌙</span>
+        <span class="chip-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+    <main class="main">
+      <header class="view-header">
+        <h2>Operations Manager Dashboard</h2>
+        <p>Live overview of queues, sensors, and AI-driven interventions.</p>
+      </header>
+      <div class="grid grid-ops">
+        <section class="card span-2">
+          <div class="section-header">
+            <div>
+              <h3>Queue overview (simulated)</h3>
+              <p class="section-sub">Wait time and throughput, updated every few seconds.</p>
+            </div>
+          </div>
+          <div class="chart-wrap">
+            <canvas id="opsWaitChart"></canvas>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Sensor health</h3>
+          </div>
+          <ul id="sensorList" class="sensor-list"></ul>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Checkpoint capacity</h3>
+          </div>
+          <div class="gauge">
+            <div class="gauge-inner">
+              <div id="capacityValue" class="gauge-value">72%</div>
+              <div class="gauge-label">Security North</div>
+            </div>
+          </div>
+          <p class="section-sub">Estimated based on current arrivals and processing.</p>
+        </section>
+
+        <section class="card span-2">
+          <div class="section-header">
+            <h3>AI suggestions</h3>
+            <span id="suggestionCountdown" class="tag">Next update in 15s</span>
+          </div>
+          <ul id="suggestionList" class="suggestions"></ul>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iQueue | Real-time, AI-powered queue intelligence</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="app-shell">
+
+  <header class="top-nav">
+    <div class="brand">
+      <div class="logo-orbit">
+        <div class="logo-core"></div>
+        <div class="logo-ring"></div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">iQueue</span>
+        <span class="brand-tagline">Real-time, AI-powered queue intelligence</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link ">Home</a>
+      <a href="operations.html" class="nav-link ">Operations</a>
+      <a href="employee.html" class="nav-link nav-link-active">Employee</a>
+      <a href="parking.html" class="nav-link ">Parking</a>
+      <a href="sensor.html" class="nav-link ">Sensor</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="chip">
+        <span class="chip-icon">🌙</span>
+        <span class="chip-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+    <main class="main">
+      <header class="view-header">
+        <h2>Employee View</h2>
+        <p>Simple, actionable instructions and live queue pressure.</p>
+      </header>
+      <div class="grid grid-employee">
+        <section class="card span-2">
+          <div class="section-header">
+            <h3>Next action</h3>
+            <span class="tag tag-warn">Live</span>
+          </div>
+          <p class="employee-instruction">
+            Traffic flow heavy — open checkpoint C5 in
+            <span id="employeeCountdown">07:00</span>.
+          </p>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Queue pressure</h3>
+          </div>
+          <div class="pressure-bar">
+            <div id="pressureFill" class="pressure-fill"></div>
+          </div>
+          <p id="pressureLabel" class="section-sub">Zone C · Medium pressure</p>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Lane snapshot</h3>
+          </div>
+          <ul class="lane-list">
+            <li><span>Lane C3</span><span class="badge badge-good">OK · 6 min</span></li>
+            <li><span>Lane C4</span><span class="badge badge-warn">High · 14 min</span></li>
+            <li><span>Lane C5</span><span class="badge badge-idle">Closed</span></li>
+          </ul>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

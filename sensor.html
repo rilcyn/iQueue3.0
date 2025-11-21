@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iQueue | Real-time, AI-powered queue intelligence</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="app-shell">
+
+  <header class="top-nav">
+    <div class="brand">
+      <div class="logo-orbit">
+        <div class="logo-core"></div>
+        <div class="logo-ring"></div>
+      </div>
+      <div class="brand-text">
+        <span class="brand-name">iQueue</span>
+        <span class="brand-tagline">Real-time, AI-powered queue intelligence</span>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link ">Home</a>
+      <a href="operations.html" class="nav-link ">Operations</a>
+      <a href="employee.html" class="nav-link ">Employee</a>
+      <a href="parking.html" class="nav-link ">Parking</a>
+      <a href="sensor.html" class="nav-link nav-link-active">Sensor</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="chip">
+        <span class="chip-icon">🌙</span>
+        <span class="chip-label">Dark</span>
+      </button>
+    </div>
+  </header>
+
+    <main class="main">
+      <header class="view-header">
+        <h2>Sensor View</h2>
+        <p>LiDAR point cloud preview and coverage schematic.</p>
+      </header>
+      <div class="grid grid-sensor">
+        <section class="card">
+          <div class="section-header">
+            <h3>LiDAR point cloud</h3>
+            <span class="tag tag-live">LIVE (simulated)</span>
+          </div>
+          <figure class="figure">
+            <img src="assets/img/lidar-view.png" alt="LiDAR point cloud mockup" class="figure-img" />
+            <figcaption class="figure-caption">
+              Each point represents a reflection from a person or surface in the sensor's field of view.
+            </figcaption>
+          </figure>
+        </section>
+
+        <section class="card">
+          <div class="section-header">
+            <h3>Sensor coverage</h3>
+          </div>
+          <div class="coverage-map">
+            <div class="coverage-node node-a"><span class="coverage-label">S1</span></div>
+            <div class="coverage-node node-b"><span class="coverage-label">S2</span></div>
+            <div class="coverage-node node-c"><span class="coverage-label">S3</span></div>
+          </div>
+          <p class="section-sub">
+            Overlapping coverage ensures redundancy and robust counting even if one sensor goes offline.
+          </p>
+        </section>
+      </div>
+    </main>
+  </div>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
